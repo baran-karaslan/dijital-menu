@@ -130,9 +130,13 @@ npm test
 
 ### Author
 
-**Baran Karaslan** — [github.com/baran-karaslan](https://github.com/baran-karaslan)
+**Baran Karaslan**
 
-Want a similar menu for your business? Reach out via GitHub.
+- GitHub: [github.com/baran-karaslan](https://github.com/baran-karaslan)
+- LinkedIn: [linkedin.com/in/barankaraslan](https://www.linkedin.com/in/barankaraslan)
+- Email: [baran.th.karaslan@gmail.com](mailto:baran.th.karaslan@gmail.com)
+
+Want a similar menu for your business? Get in touch.
 
 ### License
 
@@ -201,9 +205,13 @@ telefonundan günceller. Aralık 2026'dan beri her gün kullanılıyor ve **ayl�
 
 ### Geliştirici
 
-**Baran Karaslan** — [github.com/baran-karaslan](https://github.com/baran-karaslan)
+**Baran Karaslan**
 
-İşletmeniz için benzer bir menü mü istiyorsunuz? GitHub üzerinden ulaşabilirsiniz.
+- GitHub: [github.com/baran-karaslan](https://github.com/baran-karaslan)
+- LinkedIn: [linkedin.com/in/barankaraslan](https://www.linkedin.com/in/barankaraslan)
+- E-posta: [baran.th.karaslan@gmail.com](mailto:baran.th.karaslan@gmail.com)
+
+İşletmeniz için benzer bir menü mü istiyorsunuz? Bana ulaşabilirsiniz.
 
 ### Lisans
 
